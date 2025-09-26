@@ -1,0 +1,2 @@
+# Sematictags
+CLASS - ACTIVITYS
